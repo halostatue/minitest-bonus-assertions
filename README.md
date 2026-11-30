@@ -10,8 +10,8 @@
 
 ## Description
 
-Bonus assertions for [Minitest][minitest], providing assertions I (used to) use
-frequently, supporting only Ruby 2.0 or better.
+Bonus assertions for [Minitest][minitest], providing assertions I (used to)
+use frequently, supporting only Ruby 2.0 or better.
 
 > I have not used these regularly for tests in about ten years. They're still
 > likely good, but I no longer consider them necessary.
@@ -20,7 +20,8 @@ frequently, supporting only Ruby 2.0 or better.
 
 New assertions:
 
-- `assert_false` / `must_be_false`: requires that the value be exactly `false`.
+- `assert_false` / `must_be_false`: requires that the value be exactly
+  `false`.
 - `assert_true` / `must_be_true`: requires that the value be exactly `true`.
 - `assert_between` / `must_be_between`: requires that the value be strictly
   between the low and high values provided, or the range (this test is
@@ -35,8 +36,8 @@ New assertions:
 - `assert_set_equal` / `must_equal_set`: requires that the actual enumerable
   have the same values as the expected enumerable, without regard to order and
   ignoring duplicate values.
-- `refute_set_equal` / `must_not_equal_set`: requires that the actual enumerable
-  _not_ have the same values as the expected enumerable.
+- `refute_set_equal` / `must_not_equal_set`: requires that the actual
+  enumerable _not_ have the same values as the expected enumerable.
 - `assert_result_equal`: requires that the actual is equal to the result of
   evaluating an expression.
 
@@ -47,22 +48,23 @@ see its documentation.
 
 ## Background
 
-`minitest-bonus-assertions` started life as a patch to Ben Somer’s
-[`minitest-extra-assertions`][extra]. There were some nice assertions included,
-but there were other changes that needed to be made to bring it up to support
-Minitest 5. There was also an override to the default `assert_match`
-implementation meant to ease the transition from Test::Unit (the main reason he
-wrote this assertion plugin for Minitest in the first place). I do not believe
-this is sensible five major versions into Minitest: I removed it. Ben did not
-feel comfortable making this particular change, so I felt that the best way to
-provide the original assertions and my new assertions—without the `assert_match`
-override—was to fork this as a new project. I am indebted to Ben and his
-contributors for writing these assertions in the first place.
+`minitest-bonus-assertions` started life as a patch to
+[`minitest-extra-assertions`][extra] by Ben Somers. There were some nice
+assertions included, but there were other changes that needed to be made to
+bring it up to support Minitest 5. There was also an override to the default
+`assert_match` implementation meant to ease the transition from Test::Unit
+(the main reason he wrote this assertion plugin for Minitest in the first
+place). I do not believe this is sensible five major versions into Minitest: I
+removed it. Ben did not feel comfortable making this particular change, so I
+felt that the best way to provide the original assertions and my new
+assertions—without the `assert_match` override—was to fork this as a new
+project. I am indebted to Ben and his contributors for writing these
+assertions in the first place.
 
 ## `minitest-bonus-assertions` Semantic Versioning
 
-`minitest-bonus-assertions` uses a [Semantic Versioning][semver] scheme with one
-change:
+`minitest-bonus-assertions` uses a [Semantic Versioning][semver] scheme with
+one change:
 
 - When PATCH is zero (`0`), it will be omitted from version references.
 
