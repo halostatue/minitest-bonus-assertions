@@ -1,21 +1,23 @@
 ##
 # Use Minitest::AssertionTests to test assertions for Minitest.
 #
-#   describe Minitest::BonusAssertions do
-#     include Minitest::AssertionTests
+# ```ruby
+# describe Minitest::BonusAssertions do
+#   include Minitest::AssertionTests
 #
-#     it 'be triggered for false or nil' do
-#       assert_expected_assertions 2 do
-#         assert_assertion_triggered '<true> expected but was false.' do
-#           tc.assert_true false
-#         end
+#   it 'be triggered for false or nil' do
+#     assert_expected_assertions 2 do
+#       assert_assertion_triggered '<true> expected but was false.' do
+#         tc.assert_true false
+#       end
 #
-#         assert_assertion_triggered '<true> expected but was nil.' do
-#           tc.assert_true nil
-#         end
+#       assert_assertion_triggered '<true> expected but was nil.' do
+#         tc.assert_true nil
 #       end
 #     end
 #   end
+# end
+# ```
 module Minitest::AssertionTests
   # The test case to use for the assertion under test.
   attr_reader :tc
@@ -49,7 +51,8 @@ module Minitest::AssertionTests
 
     msg = e.message.sub(/(---Backtrace---).*/m, '\1')
     msg.gsub!(/\(oid=[-0-9]+\)/, "(oid=N)")
-    msg.gsub!(/(\d\.\d{6})\d+/, '\1xxx') # normalize: ruby version, impl, platform
+    # normalize: ruby version, implementation, platform
+    msg.gsub!(/(\d\.\d{6})\d+/, '\1xxx')
 
     assert_equal expected, msg
   end

@@ -32,14 +32,14 @@
 - 2 minor enhancements
 
   - Made the expectation `must_be_between` ready for the next version of
-    Minitest by calling `assert_between` on the test context (`ctx`) rather than
-    on the bare object under test. Because of this change,
+    Minitest by calling `assert_between` on the test context (`ctx`) rather
+    than on the bare object under test. Because of this change,
     `minitest-bonus-assertions` is now tested for compatibility only with
     `minitest` 5.8 or higher.
 
   - Added `assert_set_equal` and `refute_set_equal` (with expectation forms of
-    `must_equal_set` and `must_not_equal_set`) to test enumerable values for set
-    equality.
+    `must_equal_set` and `must_not_equal_set`) to test enumerable values for
+    set equality.
 
 - 1 minor bug fix
 
